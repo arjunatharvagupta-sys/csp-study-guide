@@ -2,6 +2,8 @@
 
 > The whole AP Computer Science Principles course on one page: five Big Ideas, thirty-five topics, the exam weightings, and a practice bank that explains *why* an answer is right.
 
+It's a static site — plain HTML, CSS and JavaScript — so it runs straight from a browser tab, with no build step, no dependencies and no server.
+
 Built as a study companion rather than a textbook. Every topic mirrors the structure of the official College Board Course and Exam Description, so you can work through it in the same order your class does — and every practice question teaches the reasoning, not just the letter.
 
 ## What's in it
@@ -18,7 +20,7 @@ Topics carry the official exam weighting and a note on how that Big Idea shows u
 
 ## Run it
 
-No build step, no dependencies, no server:
+Download or clone the repo and open the guide:
 
 ```bash
 open index.html
